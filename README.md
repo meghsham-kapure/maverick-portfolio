@@ -1,4 +1,4 @@
-# Expressive Design Nest
+# maverick-portfolio/
 
 A personal portfolio web app built with React, TypeScript, Vite, Tailwind CSS, and shadcn/ui components.
 
